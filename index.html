@@ -655,6 +655,12 @@
     transform: scale(1.1);
   }  /* ── Riga dati societari: a capo su schermi piccoli ── */
   @media(max-width:900px) { footer .legal-line { white-space:normal !important; max-width:100% !important; overflow-wrap:anywhere; } }
+
+  /* ── Telefono: niente contenuti tagliati a destra ── */
+  @media(max-width:600px) {
+    .preview-layout { grid-template-columns:minmax(0,1fr); }
+    .preview-phones .prev-phone, .preview-phones .scroll-phone { flex:0 1 auto; min-width:0; }
+  }
 </style>
 </head>
 <body>
