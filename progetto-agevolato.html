@@ -400,6 +400,13 @@
     from { opacity: 0; }
     to   { opacity: 1; }
   }
+
+  /* ── Dati agevolazione (CUP / contributo) ── */
+  .grant-data { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:0; }
+  .grant-data > div { background:white; border:1px solid rgba(245,74,74,.2); border-radius:20px; padding:22px 24px; }
+  .grant-data dt { font-size:13px; font-weight:600; color:var(--text); margin-bottom:6px; }
+  .grant-data dd { margin:0; font-size:20px; font-weight:700; color:var(--dark); white-space:nowrap; }
+  @media(max-width:760px) { .grant-data { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -460,6 +467,13 @@
 
 <!-- CONTENT -->
 <div class="page-content">
+
+  <!-- Dati dell'agevolazione: CUP e contributo concesso -->
+  <dl class="grant-data">
+    <div><dt>Beneficiario</dt><dd>She Bloom S.r.l.</dd></div>
+    <div><dt>CUP del progetto</dt><dd>F88I25004000004</dd></div>
+    <div><dt>Contributo concesso</dt><dd>€ 70.560,00</dd></div>
+  </dl>
 
   <!-- Art. 27 Description Box -->
   <div class="art27-box">
